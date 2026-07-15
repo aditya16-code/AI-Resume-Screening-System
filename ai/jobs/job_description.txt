@@ -1,0 +1,45 @@
+Job Title: Java Full Stack Developer
+
+Company: ABC Technologies
+
+Location: Noida, Uttar Pradesh
+
+Experience Required:
+0-2 Years
+
+Education:
+B.Tech
+Computer Science
+
+Required Skills:
+Java
+Spring Boot
+React
+MySQL
+Git
+REST API
+Docker
+AWS
+Hibernate
+
+Preferred Skills:
+JavaScript
+HTML
+CSS
+Node.js
+
+Project Requirements:
+Candidates should have completed at least one full-stack project using Java and React.
+
+Responsibilities:
+- Develop and maintain web applications.
+- Build REST APIs using Spring Boot.
+- Design responsive user interfaces using React.
+- Work with MySQL databases.
+- Collaborate with team members using Git.
+- Deploy applications on AWS.
+- Write clean, efficient, and maintainable code.
+
+Good Communication Skills Required.
+
+Immediate Joiners Preferred.

@@ -32,3 +32,4 @@
 - Visual Studio Code
 - Python 3.12
 - Node.js
+- <img width="1906" height="976" alt="image" src="https://github.com/user-attachments/assets/583fd0e4-c84d-4f87-850b-7bba4935988c" />
